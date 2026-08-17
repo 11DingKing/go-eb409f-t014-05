@@ -67,7 +67,7 @@ const (
 // IsOccupying reports whether an order in this state holds a cabin slot.
 func (s WorkOrderStatus) IsOccupying() bool {
 	switch s {
-	case StatusWindowLocked, StatusSigned:
+	case StatusWindowLocked, StatusSigned, StatusInProgress:
 		return true
 	default:
 		return false
